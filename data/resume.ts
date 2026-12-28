@@ -6,7 +6,7 @@ export const resume = {
   meta: "PDF · 1 page · India",
   education: [{ title: "B.Tech, Computer Science and Engineering", detail: "IIIT Bhagalpur, CGPA 8.68.", when: "Graduating Jun 2027" }],
   more: [
-    { label: "Open source", title: "FlowiseAI", detail: "Merged a pull request improving dark-mode UI consistency." },
+    { label: "Open source", title: "20 merged pull requests", detail: "Into 3x-ui, Fiber, FreshRSS, Dozzle, Miniflux and FlowiseAI." },
   ],
   // shown as thumbnails that open the PDF; image = page 1 of the PDF (pdftoppm -r 80 -jpeg); credly = public badge page, shown as "Verify on Credly" when set
   certificates: [
